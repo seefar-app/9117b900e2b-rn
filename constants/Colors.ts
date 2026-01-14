@@ -1,0 +1,83 @@
+const tintColorLight = '#d97706';
+const tintColorDark = '#fbbf24';
+
+export const Colors = {
+  light: {
+    text: '#1c1917',
+    textSecondary: '#57534e',
+    textTertiary: '#78716c',
+    background: '#fafaf9',
+    backgroundSecondary: '#f5f5f4',
+    card: '#ffffff',
+    tint: tintColorLight,
+    icon: '#78716c',
+    tabIconDefault: '#a8a29e',
+    tabIconSelected: tintColorLight,
+    border: '#e7e5e4',
+    borderLight: '#f5f5f4',
+    primary: '#d97706',
+    primaryLight: '#fbbf24',
+    primaryDark: '#b45309',
+    secondary: '#f5f5f4',
+    accent: '#f97316',
+    success: '#22c55e',
+    warning: '#eab308',
+    error: '#ef4444',
+    info: '#3b82f6',
+    gradient: {
+      primary: ['#d97706', '#f59e0b', '#fbbf24'],
+      sunset: ['#f97316', '#d97706', '#b45309'],
+      golden: ['#fbbf24', '#f59e0b', '#d97706'],
+    },
+  },
+  dark: {
+    text: '#fafaf9',
+    textSecondary: '#d6d3d1',
+    textTertiary: '#a8a29e',
+    background: '#1c1917',
+    backgroundSecondary: '#292524',
+    card: '#292524',
+    tint: tintColorDark,
+    icon: '#a8a29e',
+    tabIconDefault: '#78716c',
+    tabIconSelected: tintColorDark,
+    border: '#44403c',
+    borderLight: '#292524',
+    primary: '#fbbf24',
+    primaryLight: '#fcd34d',
+    primaryDark: '#f59e0b',
+    secondary: '#292524',
+    accent: '#fb923c',
+    success: '#4ade80',
+    warning: '#facc15',
+    error: '#f87171',
+    info: '#60a5fa',
+    gradient: {
+      primary: ['#f59e0b', '#d97706', '#b45309'],
+      sunset: ['#fb923c', '#f97316', '#ea580c'],
+      golden: ['#fcd34d', '#fbbf24', '#f59e0b'],
+    },
+  },
+};
+
+export const Spacing = {
+  xs: 4,
+  sm: 8,
+  md: 12,
+  lg: 16,
+  xl: 20,
+  '2xl': 24,
+  '3xl': 32,
+  '4xl': 40,
+  '5xl': 48,
+};
+
+export const BorderRadius = {
+  sm: 8,
+  md: 12,
+  lg: 16,
+  xl: 20,
+  '2xl': 24,
+  '3xl': 32,
+  full: 9999,
+};
